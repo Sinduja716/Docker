@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: html-demo
-        image: SINDUJA716/html-demo:latest
+        image: sinduja716/html-demo:latest
         ports:
         - containerPort: 80
 ---
